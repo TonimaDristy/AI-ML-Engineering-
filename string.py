@@ -5,7 +5,7 @@
 #dynamically typed
 
 a= "this is a string"
-b="this is also a sting"
+b="this is also a sting %"
 c="""hi"""
 print (a)
 print (b)
@@ -14,5 +14,5 @@ print (type(a))
 print (type(b))
 print (type(c))
 """ 
-multi comment
+multi comment 
 """
